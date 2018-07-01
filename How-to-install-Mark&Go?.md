@@ -5,3 +5,5 @@ Apart from that, if you want to get the latests features, you can go to the [rel
 Note that the locally installed version is not automatically updated.
 
 The third method, and if you want to try the under-development features or contribute on development, follow the [instructions for contributors](https://github.com/haritzmedina/MarkAndGo/blob/master/README.md).
+
+Improvements, bugs notification or any kind of feedback will be appreciated.
