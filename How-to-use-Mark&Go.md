@@ -2,6 +2,9 @@ This documentation, as same as the tool, is in pre-alpha release, so it could be
 
 You need to have installed Mark&Go before using it. If you want to install it, please follow [this link](https://github.com/haritzmedina/MarkAndGo/wiki/How-to-install-Mark&Go%3F).
 
+# Minimum requirements
+This extension currently works on [Google Chrome](https://www.google.com/chrome/) web browser. To start using it, you must need to have a [Google Sheets](https://www.google.com/sheets/about/) account and a [Hypothes.is](https://web.hypothes.is/) account. The first time you use Mark&Go it will ask you permissions for this two services.
+
 # Defining rubrics
 The spreadsheet is where the rubrics are defined and the marks are shown in a tabular format. [Here is a template](https://docs.google.com/spreadsheets/d/13Q-Lf8DvRuhPD7SkB5J17UGewmpk3b6lb-bAhPRrB6I/edit?usp=sharing) of how to define a spreadsheet to start marking with Mark&Go. The spreadsheet format is the following:
 - First column represent the students
