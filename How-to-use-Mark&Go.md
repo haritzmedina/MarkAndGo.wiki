@@ -7,11 +7,9 @@ This extension currently works on [Google Chrome](https://www.google.com/chrome/
 
 # Defining rubrics
 The spreadsheet is where the rubrics are defined and the marks are shown in a tabular format. [Here is a template](https://docs.google.com/spreadsheets/d/13Q-Lf8DvRuhPD7SkB5J17UGewmpk3b6lb-bAhPRrB6I/edit?usp=sharing) of how to define a spreadsheet to start marking with Mark&Go. The spreadsheet format is the following:
-- First column represent the students
-- Rest of the columns are each competence to evaluate. (Only until a column with name "Total" is found
-- Each row is an examined student name and URL to the exam. (See compatible repositories)
-
- the name of the exam, each of the columns represent a competence to evaluate, and each row is an examined student. The tool in the first time will 
+- First column represent students.
+- The rest of the columns are each competence to evaluate. (Only until a column with name "Total" is found)
+- For each student, a link must be provided, where the exam is hosted at. For example: [https://drive.google.com/drive/folders/17f034xn3otZw96lJcdTKiE8gINL3j25d](https://drive.google.com/drive/folders/17f034xn3otZw96lJcdTKiE8gINL3j25d). (See compatible repositories)
 
 To set the possible values or criteria, in the 2º row clicking on right click, you can set which one is the range value for each competence.
 
@@ -37,14 +35,21 @@ When moving to the marking exam mode, you can:
 
 # Compatibility
 ## Compatible repositories for exams
-It is possible to annotate any HTML or PDF file saved in .PDF raw format. It can be hosted in any website which allows a view of the RAW version of the PDF (like this one) or stored in Dropbox (like this other one).
-The student's exam must have an unique URL. The URL is the mechanism to identify the row in the spreadsheet to automatically populate student's exam marks.
+It is possible to annotate any HTML webpage or PDF file saved in .PDF raw format. The PDFs can be hosted in any website which allows a view of the RAW version of the PDF (like [this one](http://www.pdf995.com/samples/pdf.pdf)) or stored in Dropbox (like [this other one](https://www.dropbox.com/s/lnek1vbhlmi96kj/Aalst%20-%202014%20-%20Data%20Scientist%20The%20Engineer%20of%20the%20Future.pdf?raw=1)).
+The student's exam must have an unique URL. The URL is the mechanism to identify the row in the spreadsheet to automatically populate student's exam marks in the spreadsheet while annotating.
 
 ## Dropbox PDF
 
 Mark&Go supports PDFs stored in Dropbox. Dropbox, by default, previews PDFs in its own previewer. It is possible to annotate, but its not suitable to work with. For that, Dropbox allow us to view PDFs using the native chrome PDF visor (rendering of the raw version of the PDF) and annotate using the highlighter. To get the raw version of a PDF requires to be publicly shared:
 
 In dropbox, in the file that we want to share, click on "Share" button and click on "Create a link". We don't have to give editing permissions for the file, with reading is enough.
-The URL should have more or less this format: https://www.dropbox.com/s/lnek1vbhlmi96kj/Aalst%20-%202014%20-%20Data%20Scientist%20The%20Engineer%20of%20the%20Future.pdf?dl=0
-We must change link's last parameter from dl=0 to raw=1. The result will be something like this: https://www.dropbox.com/s/lnek1vbhlmi96kj/Aalst%20-%202014%20-%20Data%20Scientist%20The%20Engineer%20of%20the%20Future.pdf?raw=1
+
+The URL should have more or less this format:
+
+https://www.dropbox.com/s/lnek1vbhlmi96kj/Aalst%20-%202014%20-%20Data%20Scientist%20The%20Engineer%20of%20the%20Future.pdf?dl=0
+
+We must change link's last parameter from dl=0 to raw=1.The result will be something like this:
+
+https://www.dropbox.com/s/lnek1vbhlmi96kj/Aalst%20-%202014%20-%20Data%20Scientist%20The%20Engineer%20of%20the%20Future.pdf?raw=1
+
 This is the link we must add to the spreadsheet for further classification.
