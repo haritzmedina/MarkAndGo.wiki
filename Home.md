@@ -1,5 +1,10 @@
 Welcome to the Mark&Go wiki! Mark&Go is a tool to mark students' digital exams based on evaluation rubrics and using web annotation. It is currently under development, so feel free to ask for improvements, changes or bug fixes.
 
+# Important notes
+We have the pleasure to announce that Mark&Go v0.1+ is now compatible with Moodle. It implies that previous version which works over google drive and spreadsheets will be unmaintained. If you want to continue working with the legacy version of Mark&Go, please uninstall Mark&Go and install LegacyMark&Go (usage documentation).
+
+# How to start
+
 To learn how to install Mark&Go, go to [installation instructions](https://github.com/haritzmedina/MarkAndGo/wiki/How-to-install-Mark&Go%3F).
 
 To learn how to configure and use Mark&Go:
