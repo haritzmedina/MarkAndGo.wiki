@@ -2,6 +2,8 @@ Welcome to the Mark&Go wiki! Mark&Go is a tool to mark students' digital exams b
 
 To learn how to install Mark&Go, go to [instalation instructions](https://github.com/haritzmedina/MarkAndGo/wiki/How-to-install-Mark&Go%3F).
 
-To learn how to configure and use Mark&Go, go to the [how to use manual](https://github.com/haritzmedina/MarkAndGo/wiki/How-to-use-Mark&Go).
+To learn how to configure and use Mark&Go:
+* If you are a teacher go to the [how to use manual](https://github.com/haritzmedina/MarkAndGo/wiki/How-to-use-Mark&Go-(teachers'-guide)).
+* If you are a student, go to the [how to get my feedback using Mark&Go](https://github.com/haritzmedina/MarkAndGo/wiki/How-to-use-Mark&Go-(students'-guide))
 
 If you have any doubts or any ideas, you can just comment us [by email](mailto:haritzmedina@gmail.com) or preferably using [Github issues](https://github.com/haritzmedina/MarkAndGo/issues).
