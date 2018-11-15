@@ -1,6 +1,6 @@
 Welcome to the Mark&Go wiki! Mark&Go is a tool to mark students' digital exams based on evaluation rubrics and using web annotation. It is currently under development, so feel free to ask for improvements, changes or bug fixes.
 
-To learn how to install Mark&Go, go to [instalation instructions](https://github.com/haritzmedina/MarkAndGo/wiki/How-to-install-Mark&Go%3F).
+To learn how to install Mark&Go, go to [installation instructions](https://github.com/haritzmedina/MarkAndGo/wiki/How-to-install-Mark&Go%3F).
 
 To learn how to configure and use Mark&Go:
 * If you are a teacher, go to [how to assess assignments using Mark&Go](https://github.com/haritzmedina/MarkAndGo/wiki/How-to-use-Mark&Go-(teachers'-guide)).
