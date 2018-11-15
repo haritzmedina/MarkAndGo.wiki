@@ -1,4 +1,8 @@
-This documentation, as same as the tool, is in pre-alpha release, so it could be outdated, wrong or incomplete. Please, feel free to ask any doubt to the developers via [email](mailto:haritzmedina@gmail.com), [github issues](https://github.com/haritzmedina/MarkAndGo/issues) or via [chrome store support](https://chrome.google.com/webstore/detail/markgo/kjedcndgienemldgjpjjnhjdhfoaocfa/support).
+![](https://haritzmedina.com/icons/warning.png)
+
+Notice that LegacyMark&Go is outdated and it's documentation won't be updated anymore. The documentation for the new Mark&Go is [here](https://github.com/haritzmedina/MarkAndGo/wiki).
+
+This documentation, as same as the tool, is in pre-alpha release, so it could be wrong or incomplete. Please, feel free to ask any doubt to the developers via [email](mailto:haritzmedina@gmail.com), [github issues](https://github.com/haritzmedina/MarkAndGo/issues) or via [chrome store support](https://chrome.google.com/webstore/detail/markgo/kjedcndgienemldgjpjjnhjdhfoaocfa/support).
 
 You need to have installed Mark&Go before using it. If you want to install it, please follow [this link](https://github.com/haritzmedina/MarkAndGo/wiki/How-to-install-Mark&Go%3F).
 
