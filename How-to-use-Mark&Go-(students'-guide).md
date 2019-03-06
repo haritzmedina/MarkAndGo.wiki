@@ -1,7 +1,7 @@
 Mark&Go supports feedback review over moodle. You can check your assignment assessment following the current steps. Currently it is supported [Google Chrome](https://www.google.com/chrome/) (or [Chromium](https://www.chromium.org/getting-involved/download-chromium)) and [Opera](https://www.opera.com/es/download) web browsers.
 
-While we are preparing a better documentation for Mark&Go, you can check this
-[small video](https://youtu.be/4ZPBlIibqzw?t=278) to learn how to use Mark&Go to review your assignment feedback.
+While we are preparing a better documentation for Mark&Go, you can check also this
+[small video](https://youtu.be/4ZPBlIibqzw?t=278) to learn how to use Mark&Go to review your assignment feedback. Feel free to [open an issue](https://github.com/haritzmedina/MarkAndGo/issues/new) if you get lost in any of the steps or if you have an idea to improve the extension or its documentation.
 
 ## 1. Open Moodle and go to your assignment page.
 
