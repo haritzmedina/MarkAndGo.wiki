@@ -71,9 +71,9 @@ Assignment annotated (Figure 11)
 
 ## 4. Interact with your assignment feedback
 
-It is possible navigate through your assignment annotations clicking on the sidebar buttons.
-If you hover an annotation it will shown you the feedback comment, your mark and the criteria that pertains to.
-If you double click on an annotation, you can reply to your teacher's feedback (see Figure 12), to ask for clarification, etc. Currently it is possible to modify the comment of your last comment, but not if your teacher replies to you.
+* It is possible navigate through your assignment annotations clicking on the sidebar buttons.
+* If you hover an annotation it will shown you the feedback comment, your mark and the criteria that pertains to.
+* If you double click on an annotation, you can reply to your teacher's feedback (see Figure 12), to ask for clarification, etc. Currently it is possible to modify the comment of your last comment, but not if your teacher replies to you.
 
 Replying to your teacher (Figure 12)
 ![image](https://user-images.githubusercontent.com/6429012/53905868-e1682580-4049-11e9-9e44-39aea642e320.png)
