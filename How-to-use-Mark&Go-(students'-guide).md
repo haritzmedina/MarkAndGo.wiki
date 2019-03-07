@@ -33,7 +33,8 @@ This is a cloud repository where annotations are kept. Return to Feedback commen
 Join feedback group (Figure 6)
 ![image](https://user-images.githubusercontent.com/6429012/53901791-0b1c4f00-4040-11e9-8f42-951b20eb9022.png)
 
-If you have a Hypothes.is account go to Step 3.2.2. Otherwise, in Step 3.2.1 is described how to create a Hypothes.is account
+If you have a Hypothes.is account go to Step 4.2. Otherwise, in Step 4.1 is described how to create a Hypothes.is account.
+
 ### 4.1 Create Hypothes.is account
 Clicking on "Log in to join ..." Hypothes.is will ask you to give your username and password in Hypothes.is. If you don't have a Hypothes.is account, you can create one clicking on "Sign up" in the bottom of the page (Figure 7).
 
@@ -53,7 +54,7 @@ After joining Hypothes.is group (Figure 8)
 ## 4.3 See your feedback in context
 Your teacher has annotated your assignment, and you will have some comments similar to Figure 3. You will be able to see each criteria, the mark given, the comments and a link to "see in context". When you click on "see in context" (see Figure 3-C), you will be redirected to your assignment and it will shown you the assignment with the annotations given.
 
-The first time you use Mark&Go, some permissions are requested (see step 3.3.1)
+The first time you use Mark&Go, some permissions are requested (see step 4.3.1).
 
 ## 4.3.1 Give permissions to access local files to Mark&Go
 Click on Mark&Go icon (see Figure 9) and it will ask you to give local file access permissions (Figure 10).
@@ -82,5 +83,5 @@ Replying to your teacher (Figure 12)
 ### Unable to start Mark&Go
 **When happens**: It appears when you are not joined to your Hypothes.is feedback group. Mark&Go needs this because the annotations made by the teacher are stored in this Hypothes.is group.
 
-**How to solve**: To solve this problem, make sure that you are logged in Hypothes.is and that you have done correctly the step 3.2.
+**How to solve**: To solve this problem, make sure that you are logged in Hypothes.is and that you have done correctly the step 4.
 ![image](https://user-images.githubusercontent.com/6429012/53906309-e679a480-404a-11e9-9256-33fdb2ac2dc4.png)
