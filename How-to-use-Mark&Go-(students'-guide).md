@@ -33,26 +33,26 @@ This is a cloud repository where annotations are kept. Return to Feedback commen
 Join feedback group (Figure 6)
 ![image](https://user-images.githubusercontent.com/6429012/53901791-0b1c4f00-4040-11e9-8f42-951b20eb9022.png)
 
-If you have a Hypothes.is account go to Step 4.2. Otherwise, in Step 4.1 is described how to create a Hypothes.is account.
+If you already have an Hypothes.is account, then go to Step 4.2. Otherwise, Step 4.1 describes how to create an Hypothes.is account.
 
-### 4.1 Create Hypothes.is account
-Clicking on "Log in to join ..." Hypothes.is will ask you to give your username and password in Hypothes.is. If you don't have a Hypothes.is account, you can create one clicking on "Sign up" in the bottom of the page (Figure 7).
+### 4.1 Create an account in Hypothes.is
+Navigate to [https://hypothes.is/login ](https://hypothes.is/login ). Click on the "Sign up" bottom at the bottom of this page (Figure 7).
 
 Sign up in Hypothes.is (Figure 7)
 ![image](https://user-images.githubusercontent.com/6429012/53902795-44ee5500-4042-11e9-86d5-91fd661d63e9.png)
 
-Hypothes.is will ask you for an username, a password and an email account. It is important to use a valid email account because Hypothes.is will send you an activation link to your email.
+Hypothes.is prompt you for an username, a password and an email account. It is important to use a valid email account because Hypothes.is will send you an activation link to this email.
 
-After creating and activating your Hypothes.is account you can [log in](https://hypothes.is/login) and join the feedback group (Step 4).
+Once you have an account in Hypothesis, go bar to your Moodle's assignment page (Figure 3)
 
-### 4.2 Join the Hypothes.is feedback group
-After clicking on "Join Hypothes.is group" in Moodle (see Figure 3-B) you need to click on "Join MGXXXXX" button in Hypothes.is. If everything is okay, you will see a similar page to Figure 8. You can close this tab and return to Moodle.
+### 4.2 Join the  feedback group
+Once on your assignment page, click on "Join Hypothes.is group" in Moodle (see Figure 3-B). Once on Hypothesis,  click on "Join MGXXXXX" button in Hypothes.is. If everything is okay, you will see a similar page to Figure 8. You can close this tab and return to Moodle.
 
 After joining Hypothes.is group (Figure 8)
 ![image](https://user-images.githubusercontent.com/6429012/53903686-9a2b6600-4044-11e9-8930-a0999858b7c9.png)
 
 ## 4.3 See your feedback in context
-Your teacher has annotated your assignment, and you will have some comments similar to Figure 3. You will be able to see each criteria, the mark given, the comments and a link to "see in context". When you click on "see in context" (see Figure 3-C), you will be redirected to your assignment and it will shown you the assignment with the annotations given.
+Your teacher has annotated your assignment similar to the example in Figure 3. You will be able to see each criteria, the mark given, the comments and a link to "see in context". Click on "see in context" (see Figure 3-C), you will be redirected to your assignment and it will shown you the assignment with the annotations given.
 
 The first time you use Mark&Go, some permissions are requested (see step 4.3.1).
 
@@ -65,7 +65,7 @@ Click on Mark&Go icon (Figure 9)
 Asking for local file permissions (Figure 10)
 ![image](https://user-images.githubusercontent.com/6429012/53904121-a106a880-4045-11e9-82a2-667f4fd79442.png)
 
-Follow the instructions given: right-click on Mark&Go icon, manage extensions and activate "enable access to file URLs" and go to Moodle again and click again in "see in context". Now you will see your assignment annotated (Figure 11).
+Follow the instruction: right-click on Mark&Go icon, manage extensions and activate "enable access to file URLs". Go back to Moodle and click again in "see in context". Now you will see your assignment annotated (Figure 11).
 
 Assignment annotated (Figure 11)
 ![image](https://user-images.githubusercontent.com/6429012/53905373-b0d3bc00-4048-11e9-9e7f-409a8f0b1633.png)
