@@ -19,7 +19,7 @@ Feedback comments (Figure 3)
 ## 3. Install  Mark&Go 
 Mark&Go is a Moodle plug-in  for marking student assignments which have been uploaded to Moodle. Mark&go works for [Google Chrome](https://www.google.com/chrome/) (or [Chromium](https://www.chromium.org/getting-involved/download-chromium)) and [Opera](https://www.opera.com/es/download) web browsers.
 
-To install Mark&Go go to "Feedback comments" (see Figure 3-A) and click on install Mark&Go. It will redirect you to the Chrome web store. There you need to click "Add to Chrome" button (see Figure 4) and accept the permissions that the tool needs (see Figure 5).
+To install Mark&Go go to "Feedback comments" (see Figure 3-A). Click on "install Mark&Go". It will redirect you to the Chrome Web Store. Click "Add to Chrome" button (see Figure 4) and accept the permissions that the tool needs (see Figure 5).
 
 Add to Chrome (Figure 4)
 ![image](https://user-images.githubusercontent.com/6429012/53901368-1c189080-403f-11e9-89ce-b9eec9380264.png)
